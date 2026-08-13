@@ -1,7 +1,7 @@
 {
   "dependencies": {
-    "com.inklestudios.ink-unity-integration": {
-      "version": "1.0.2",
+    "com.inkle.ink-unity-integration": {
+      "version": "1.1.8",
       "depth": 0,
       "source": "registry",
       "dependencies": {},
@@ -238,6 +238,15 @@
         "com.unity.modules.jsonserialize": "1.0.0"
       },
       "url": "https://packages.unity.com"
+    },
+    "it.lemurivolta.ink-translate": {
+      "version": "0.5.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.inkle.ink-unity-integration": "1.1.8"
+      },
+      "url": "https://package.openupm.com"
     },
     "com.unity.modules.ai": {
       "version": "1.0.0",
