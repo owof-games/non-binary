@@ -12,13 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d05577ab9dadd54469b4a9959216ec99, type: 3}
   m_Name: Ink Translate
   m_EditorClassIdentifier: 
-  InkFileAsset: {fileID: 102900000, guid: 78a9bd70d6e530440b75b114b5c014c0, type: 3}
-  SourceLanguageCode: it-IT
+  InkFileAsset: {fileID: 102900000, guid: 1d8621ea3b12c5847ac903ad6e6c0f7a, type: 3}
+  SourceLanguageCode: en-US
   OtherSupportedLanguages:
   - LanguageCode: ro-RO
     XLIFFFile: {fileID: 102900000, guid: 1b0effc02cd471842894d58b57f83296, type: 3}
     ODSFile: {fileID: 0}
-    TSVFile: {fileID: 0}
+    TSVFile: {fileID: 102900000, guid: 47f4f087912c8884f8d2adeea30fca20, type: 3}
   - LanguageCode: el-GR
     XLIFFFile: {fileID: 102900000, guid: f2451565ece912f4d8b1a9bc770f2b62, type: 3}
     ODSFile: {fileID: 0}
