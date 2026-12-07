@@ -11,6 +11,7 @@ public class ChangeLanguage : MonoBehaviour
 
     public TextAsset EnglishInkJSONAsset;
     public TextAsset SpanishInkJSONAsset;
+    public TextAsset RumenianInkJSONAsset;
 
     public void OnChooseLanguage(int languageNumber)
     {
@@ -28,6 +29,10 @@ public class ChangeLanguage : MonoBehaviour
             case 2:
                 currentValue.Current = LocalizationInfo.Languages.Spanish;
                 StoryManager.InkJSONAsset = SpanishInkJSONAsset;
+                break;
+            case 3:
+                currentValue.Current = LocalizationInfo.Languages.Rumenian;
+                StoryManager.InkJSONAsset = RumenianInkJSONAsset;
                 break;
             default:
                 return;

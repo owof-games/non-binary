@@ -38,7 +38,6 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.12731749, g: 0.13414757, b: 0.1210787, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -215,7 +214,7 @@ CanvasRenderer:
   m_CullTransparentMesh: 1
 --- !u!95 &513238304
 Animator:
-  serializedVersion: 4
+  serializedVersion: 5
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -232,7 +231,8 @@ Animator:
   m_WarningMessage: 
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorControllerStateOnDisable: 0
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!114 &513238305
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -306,6 +306,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 01614664b831546d2ae94a42149d80ac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  m_SendPointerHoverToParent: 1
   m_MoveRepeatDelay: 0.5
   m_MoveRepeatRate: 0.1
   m_XRTrackingOrigin: {fileID: 0}
@@ -327,6 +328,7 @@ MonoBehaviour:
     type: 3}
   m_DeselectOnBackgroundClick: 0
   m_PointerBehavior: 0
+  m_CursorLockBehavior: 0
 --- !u!1001 &1085222597
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -483,7 +485,7 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
 --- !u!95 &1168073462
 Animator:
-  serializedVersion: 4
+  serializedVersion: 5
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -500,7 +502,8 @@ Animator:
   m_WarningMessage: 
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorControllerStateOnDisable: 0
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!320 &1168073463
 PlayableDirector:
   m_ObjectHideFlags: 0
@@ -572,7 +575,7 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
 --- !u!95 &1246313154
 Animator:
-  serializedVersion: 4
+  serializedVersion: 5
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -589,7 +592,8 @@ Animator:
   m_WarningMessage: 
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorControllerStateOnDisable: 0
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1676374247
 GameObject:
   m_ObjectHideFlags: 0
@@ -861,6 +865,7 @@ Canvas:
   m_OverrideSorting: 0
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
+  m_VertexColorAlwaysGammaSpace: 0
   m_AdditionalShaderChannelsFlag: 25
   m_SortingLayerID: 0
   m_SortingOrder: 0
@@ -1168,7 +1173,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
 --- !u!95 &1874643812
 Animator:
-  serializedVersion: 4
+  serializedVersion: 5
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -1185,7 +1190,8 @@ Animator:
   m_WarningMessage: 
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorControllerStateOnDisable: 0
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!114 &1874643824
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1298,7 +1304,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 90.25
+  m_fontSize: 86.6
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -1350,7 +1356,7 @@ CanvasRenderer:
   m_CullTransparentMesh: 1
 --- !u!95 &1947990434
 Animator:
-  serializedVersion: 4
+  serializedVersion: 5
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -1367,7 +1373,8 @@ Animator:
   m_WarningMessage: 
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorControllerStateOnDisable: 0
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &2044403249 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6358490653451305840, guid: b7210b622d7b87a4dbb0c7a5ec0af5b5,
@@ -1382,7 +1389,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
 --- !u!95 &2044403256
 Animator:
-  serializedVersion: 4
+  serializedVersion: 5
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -1399,7 +1406,8 @@ Animator:
   m_WarningMessage: 
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorControllerStateOnDisable: 0
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!114 &2044403257
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1424,7 +1432,7 @@ Camera:
   m_PrefabAsset: {fileID: 0}
 --- !u!95 &2122578381
 Animator:
-  serializedVersion: 4
+  serializedVersion: 5
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -1441,7 +1449,8 @@ Animator:
   m_WarningMessage: 
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorControllerStateOnDisable: 0
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1001 &60310915262760220
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1464,10 +1473,22 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5238885709169282300, guid: c277a689ece137b47b92a4404ee37d0b,
+        type: 3}
+      propertyPath: SpanishText
+      value: 
+      objectReference: {fileID: 11400000, guid: 3d46a1606b42f0c44bfb12a8eacf21d7,
+        type: 2}
+    - target: {fileID: 5238885709169282300, guid: c277a689ece137b47b92a4404ee37d0b,
+        type: 3}
+      propertyPath: RumenianText
+      value: 
+      objectReference: {fileID: 11400000, guid: 1c33d9c091d7b3043bd54fa6c6af2d8a,
+        type: 2}
     - target: {fileID: 6449302816578175817, guid: c277a689ece137b47b92a4404ee37d0b,
         type: 3}
       propertyPath: Choices.Array.size
-      value: 3
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6449302816578175817, guid: c277a689ece137b47b92a4404ee37d0b,
         type: 3}
@@ -1522,6 +1543,48 @@ PrefabInstance:
       propertyPath: Choices.Array.data[2].SpanishText
       value: 
       objectReference: {fileID: 11400000, guid: 69997fbcfede9a64c8a8c1c824e272cf,
+        type: 2}
+    - target: {fileID: 6449302816578175817, guid: c277a689ece137b47b92a4404ee37d0b,
+        type: 3}
+      propertyPath: Choices.Array.data[3].EnglishText
+      value: 
+      objectReference: {fileID: 11400000, guid: 5d149a6a61316054cbecc04123d41ff2,
+        type: 2}
+    - target: {fileID: 6449302816578175817, guid: c277a689ece137b47b92a4404ee37d0b,
+        type: 3}
+      propertyPath: Choices.Array.data[3].ItalianText
+      value: 
+      objectReference: {fileID: 11400000, guid: 5d149a6a61316054cbecc04123d41ff2,
+        type: 2}
+    - target: {fileID: 6449302816578175817, guid: c277a689ece137b47b92a4404ee37d0b,
+        type: 3}
+      propertyPath: Choices.Array.data[3].SpanishText
+      value: 
+      objectReference: {fileID: 11400000, guid: 5d149a6a61316054cbecc04123d41ff2,
+        type: 2}
+    - target: {fileID: 6449302816578175817, guid: c277a689ece137b47b92a4404ee37d0b,
+        type: 3}
+      propertyPath: Choices.Array.data[0].RumenianText
+      value: 
+      objectReference: {fileID: 11400000, guid: a49aa2d02a62464409ae2f229ac3f44e,
+        type: 2}
+    - target: {fileID: 6449302816578175817, guid: c277a689ece137b47b92a4404ee37d0b,
+        type: 3}
+      propertyPath: Choices.Array.data[1].RumenianText
+      value: 
+      objectReference: {fileID: 11400000, guid: 9a0cce163edc1d4479cf72b1e36daa18,
+        type: 2}
+    - target: {fileID: 6449302816578175817, guid: c277a689ece137b47b92a4404ee37d0b,
+        type: 3}
+      propertyPath: Choices.Array.data[2].RumenianText
+      value: 
+      objectReference: {fileID: 11400000, guid: 69997fbcfede9a64c8a8c1c824e272cf,
+        type: 2}
+    - target: {fileID: 6449302816578175817, guid: c277a689ece137b47b92a4404ee37d0b,
+        type: 3}
+      propertyPath: Choices.Array.data[3].RumenianText
+      value: 
+      objectReference: {fileID: 11400000, guid: 5d149a6a61316054cbecc04123d41ff2,
         type: 2}
     - target: {fileID: 6449302816578175817, guid: c277a689ece137b47b92a4404ee37d0b,
         type: 3}
@@ -1704,9 +1767,11 @@ MonoBehaviour:
   ItalianInkJSONAsset: {fileID: 4900000, guid: dd8e8fd22574f6c448fb77b3bde56bf7, type: 3}
   EnglishInkJSONAsset: {fileID: 4900000, guid: 05c1a0d8db96303489559aa87858023a, type: 3}
   SpanishInkJSONAsset: {fileID: 4900000, guid: 87518d827e10a8b4eb740a9cbf56ae4a, type: 3}
+  RumenianInkJSONAsset: {fileID: 4900000, guid: 572b4ff1179698442ae3d3a321b7cdf9,
+    type: 3}
 --- !u!95 &60310915262760239
 Animator:
-  serializedVersion: 4
+  serializedVersion: 5
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -1723,7 +1788,8 @@ Animator:
   m_WarningMessage: 
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorControllerStateOnDisable: 0
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1001 &1193046597964160467
 PrefabInstance:
   m_ObjectHideFlags: 0

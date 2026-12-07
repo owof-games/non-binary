@@ -8,6 +8,7 @@ public class ButtonTranslatedText : MonoBehaviour
     public StringConstant ItalianText;
     public StringConstant EnglishText;
     public StringConstant SpanishText;
+    public StringConstant RumenianText;
 
     private TextMeshProUGUI _Text = null;
     public LocalizationInfoVariable LocalizationInfoVariable;
@@ -20,11 +21,12 @@ public class ButtonTranslatedText : MonoBehaviour
 
     private void UpdateText()
     {
-        if (_Text != null && ItalianText && EnglishText && SpanishText)
+        if (_Text != null && ItalianText && EnglishText && SpanishText && RumenianText)
         {
             _Text.text
                 = LocalizationInfoVariable.Value.Current == LocalizationInfo.Languages.Italian ? ItalianText.Value
                 : LocalizationInfoVariable.Value.Current == LocalizationInfo.Languages.English ? EnglishText.Value
+                : LocalizationInfoVariable.Value.Current == LocalizationInfo.Languages.Rumenian ? RumenianText.Value
                 : SpanishText.Value;
         }
     }

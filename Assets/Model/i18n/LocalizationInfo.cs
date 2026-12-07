@@ -8,7 +8,8 @@ public struct LocalizationInfo : IEquatable<LocalizationInfo>
     {
         Italian = 1,
         English = 2,
-        Spanish = 3
+        Spanish = 3,
+        Rumenian = 4,
     }
 
     public Languages Current;
