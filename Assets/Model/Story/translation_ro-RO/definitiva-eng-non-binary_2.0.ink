@@ -11,7 +11,7 @@ VAR amab_tre = 1
 //FUNZIONI
     -> random
     === random ===
-    translated by mickey
+    tradus de
     ~ gender = RANDOM (1,2)
     
        {
@@ -61,68 +61,68 @@ VAR amab_tre = 1
     === intro_amab ===
     ~ gender = 2
     ~ amab_tre = 0
-        Mom and the car rock you on the ride home. #street
-        "Luca! You're barely born and you already got a sly face!"
-        <m>Dad</m> is on a roll.
-        <f>Mom</f>'s laugh shakes you from your slumber.
-        Outside the window your little eyes see a blurry world of lights and contours, silhouettes and glows.
-        Everything is new, beautiful. You feel like you could be anything.
-            + [You make a noise]
+        Mama și mașina te leagănă în drumul spre casă. #street
+        — Luca! Abia te-ai născut și deja ai o față șmecheră!
+        <m>Tata</m> e în vervă.
+        Râsul <f>mamei</f> te trezește din somn.
+        Pe fereastră, ochii tăi mici văd o lume încețoșată de lumini și contururi, siluete.
+        Totul e nou, frumos. Simți că ai putea fi orice.
+            + [Scoți un sunet]
             -
-        You want to share your joy, but the voices are loud and ignore you.
-        "Do you think <m>he</m>'ll want to learn the business?"
-        <m>Dad</m> turns right.
-        <f>Mom</f> looks at you.
-        "Mine or yours?"
-        "Mine! God, I don't want a <f>beautician</f> <m>son</m>!"
-        Mama brings you out of the car.
-            + [You regurgitate]
+        Vrei să-ți împărtășești bucuria, dar vocile sunt puternice și te ignoră.
+        Crezi că <m>el</m> va vrea să învețe meseria?
+        <m>Tata</m> virează la dreapta.
+        <f>Mama</f> te privește.
+        — A mea sau a ta?
+        — A mea! Doamne, nu vreau un <m>fiu</m> <f>cosmetician</f>!
+        Mama te scoate din mașină.
+            + [Regurgitezi]
             -
-        After three days of life, it's not like you can do much more.
-        You go from <f>Mom</f>'s arms to <f>Grandma</f>'s, <f>aunts</f> and <m>uncles</m> running around you.
-        Your bedroom is already full: a little bed with <m>blue</m> blankets, <m>blue</m> curtains, <m>blue</m> walls.
-        <m>Blue</m> the closet, the carpet, the pajamas they put on you.
-        Pink your cheeks as they comment on your <m>willy</m>.
-        On a shelf an array of stuffed animals: a <m>car</m>, a <m>fireman</m>, a teddy bear, a <m>bulldog</m>, a <m>soccer ball</m>.
-        Your <m>brother</m> puts the <m>ball</m> in your hands, laughing.
-        "These are <m>goalie hands</m>, look at that hook!"
-        He's happy.
-            + You just wanted something to hold on to[], these people say too much and your head spins.
+        După trei zile de viață, nu e ca și cum ai putea face prea multe.
+        Treci din brațele <f>mamei</f> în ale <f>bunicii</f>, ale <f>mătușilor</f> și ale <m>unchilor</m> din jurul tău.
+        Dormitorul tău e deja plin: un pătuț cu pături <m>albastre</m>, perdele <m>albastre</m>, pereți <m>albaștri</m>.
+        <m>Albastru</m> dulapul, covorul, pijamalele pe care ți le pun.
+        Ți se înroșesc obrajii în timp ce comentează despre <m>cucușorul</m> tău.
+        Pe un raft, un șir de jucării de pluș: o <m>mașină</m>, un <m>pompier</m>, un ursuleț, un <m>bulldog</m>, o <m>minge de fotbal</m>.
+        <m>Fratele</m> tău îți pune <m>mingea</m> în mâini, râzând.
+        Astea sunt <m>mâini de portar</m>, uitați-vă cum o ține!
+        E fericit.
+            + Tot ce voiai era ceva de care să te ții[], oamenii ăștia vorbesc prea mult și îți se învârte capul.
             -
-        <f>Grandma</f> asks your <m>brother</m> if <m>he</m> wants to hold you, <m>he</m> says <m>he</m>'s afraid of breaking you.
-        "Look, with a baby in your arms, all the little <f>girls</f> will fall for you”
-        "<f>Mom</f>, <m>he</m>'s only twelve!"
-        They walk and talk, all of them.
-        They tell each other what your future is going to be, they laugh, they draw boundaries. 
-        Their words fall on your eyes.
-        Outside, along the road, you see less and less variety, shapes and colors fade until all that remains is an expanse of <m>blue</m> <m>squares</m> and <f>pink</f> <f>triangles</f>. #people
-        Everything looks the same.
-            + [You cry]
+        <f>Bunica</f> îl întreabă pe <m>fratele</m> tău dacă <m>el</m> vrea să te țină în brațe, iar <m>el</m> spune că îi e teamă să nu te rupă.
+        — Uite, cu un bebeluș în brațe, toate <f>fetițele</f> o să te placă.
+        — <f>Mamă</f>, are doar doisprezece ani!
+        Merg și vorbesc, toți.
+        Își spun unii altora cum o să fie viitorul tău, râd, trasează limite. 
+        Vorbele lor îți cad pe ochi.
+        Afară, de-a lungul drumului, vezi tot mai puțină varietate; formele și culorile se estompează până când nu mai rămâne decât o întindere de <m>pătrate</m> <m>albastre</m> și <f>triunghiuri</f> <f>roz</f>. #people
+        Totul arată la fel.
+            + [Plângi]
             -
         -> atto_amab_uno
 
     
     ===atto_amab_uno===
-    Childhood<br/>Summer<br/>A park #title
+    Copilărie<br/>Vară<br/>Un parc #title
     
-        "Because you're a <m>boy</m>!"
-        The tone of someone saying the obvious.
-            + "So what?"
+        — Pentru că ești <m>băiat</m>!
+        Tonul cuiva care spune ceva evident.
+            + — Și?
             -
-        "And so you can't do <f>Ariel</f> because <f>she</f>'s a <f>priiiiiiiiiiiincess</f>! We need a <m>priiiiiiiiiiiiince</m>, that's all you're here for!"
-        <f>Marika</f> has <f>her</f> arms wrapped around <f>her</f> chest and is looking at you like you are the stupidest thing in the world.
-        The other <f>girls</f> are bored.
-        <f>Laura</f> keeps huffing, <f>Elisa</f> throws rocks at lizards.
-        The sun is warm and the park is filled with festive shouts.
-            + "We always do what you want!"
-            + ["Elisa can do it."]"<f>Elisa</f> can do it."
-            + [You glare at her]
+        — Și deci tu nu poți să fii <f>Ariel</f> pentru că <f>ea</f> e o <f>priiiiiiiiiiiințesă</f>! Avem nevoie de un <m>priiiiiiiiiiiiinț</m>, pentru asta ești aici!
+        <f>Marika</f> își ține brațele încrucișate la piept și se uită la tine ca și cum ai fi cel mai prost lucru din lume.
+        Celelalte <f>fete</f> sunt plictisite.
+        <f>Laura</f> tot oftează, iar <f>Elisa</f> aruncă pietre în șopârle.
+        Soarele e cald, iar parcul e plin de strigăte vesele.
+            + — Facem mereu ce vrei tu!
+            + [— Elisa poate să o facă.] <f>Elisa</f> poate să o facă.
+            + [O privești]
             -
-        "I'm the oldest so I decide and therefore you are the <m>prince</m>."
-        <f>Marika</f> walks away with <f>her</f> braids dancing.
-        They start chatting, planning.
-        Every now and then they ask you a few questions but you really don't feel like answering them now.
-        You look at your backpack with the new manga of Ranma 1/2, and you think you were so happy to just sit and read in the sun.
+        — Eu sunt cea mai mare, deci eu decid, și prin urmare tu ești <m>prințul</m>.
+        <f>Marika</f> pleacă, cu <f>codițele</f> ei legănându‑se.
+        Încep să vorbească, să facă planuri.
+        Din când în când îți mai pun câteva întrebări, dar chiar nu ai chef să le răspunzi acum.
+        Te uiți la rucsacul tău, cu noul manga Ranma 1/2, și te gândești că erai atât de fericit să stai pur și simplu la soare și să citești.
             + [You sit on the steps and ignore them]
             + You make an effort to follow along[], <>
             	but you missed something important, a dragon showed up, what's a dragon got to do with it?
